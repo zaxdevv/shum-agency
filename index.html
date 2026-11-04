@@ -1,376 +1,161 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ШУМ, digital-агентство: сайты, брендинг, performance</title>
-  <meta name="description" content="ШУМ. Концепт-сайт digital-агентства полного цикла: сайты, айдентика, performance. Портфолиный проект: кейсы, цены и контакты демонстрационные.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ШУМ — агентство для компаний, которым надоело быть как все</title>
+  <meta name="description" content="ШУМ делает айдентику, сайты и рекламные кампании для небольших компаний. Говорим «нет» чаще, чем «да». Концепт сайта.">
   <link rel="canonical" href="https://hmsusbusas-png.github.io/shum-agency/">
-
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="ШУМ*">
-  <meta property="og:title" content="ШУМ, digital-агентство: сайты, брендинг, performance">
-  <meta property="og:description" content="Концепт digital-агентства: сайты, айдентика и трафик с прозрачной аналитикой.">
-  <meta property="og:url" content="https://hmsusbusas-png.github.io/shum-agency/">
-  <meta property="og:image" content="https://hmsusbusas-png.github.io/shum-agency/screenshots/desktop.png">
-  <meta property="og:image:alt" content="ШУМ digital agency landing page concept">
   <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="ШУМ — агентство">
+  <meta property="og:description" content="Скучно — дороже всего. Айдентика, сайты и кампании для небольших компаний.">
+  <meta property="og:url" content="https://hmsusbusas-png.github.io/shum-agency/">
+  <meta property="og:image" content="https://hmsusbusas-png.github.io/shum-agency/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://hmsusbusas-png.github.io/shum-agency/screenshots/desktop.png">
-
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#f1eee6">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/unbounded-normal-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/golos-text-normal-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body id="top">
-
-  <header class="topbar">
-    <div class="container topbar__inner">
-      <a class="logo" href="#top">ШУМ<span class="logo__star">*</span></a>
-      <nav class="nav" id="nav" aria-label="Основная навигация">
-        <a class="nav__link" href="#services">Услуги</a>
-        <a class="nav__link" href="#cases">Кейсы</a>
-        <a class="nav__link" href="#approach">Подход</a>
-        <a class="nav__link" href="#reviews">Отзывы</a>
-        <a class="nav__link" href="#contacts">Контакты</a>
-      </nav>
-      <a href="#contacts" class="btn btn--primary btn--sm topbar__cta">Обсудить проект</a>
-      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="bar">
+    <a class="bar__logo" href="./" aria-label="ШУМ, на главную">ШУМ<span aria-hidden="true">*</span></a>
+    <nav class="bar__nav" aria-label="Разделы">
+      <a href="#chto-delaem">Что делаем</a>
+      <a href="#nabroski">Наброски</a>
+      <a href="#kak-rabotaem">Как работаем</a>
+      <a class="bar__cta" href="#napisat">Написать</a>
+    </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero__badges">
-          <span class="sticker sticker--acid">концепт 2026</span>
-          <span class="sticker sticker--hot">демо-кейсы</span>
-          <span class="sticker sticker--paper">Москва · удалённо</span>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero__word">ШУМ</h1>
+      <div class="hero__under">
+        <p class="hero__lead">Агентство для небольших компаний, которым надоело быть «как все». Делаем айдентику, сайты и рекламу, о которых говорят.</p>
+        <p class="hero__aside">Москва, работаем<br>с любым городом</p>
+      </div>
+    </section>
+
+    <section class="manifest" aria-label="Во что мы верим">
+      <p class="manifest__line manifest__line--1">Скучно —<br>дороже всего</p>
+      <p class="manifest__line manifest__line--2">Один смелый плакат <span class="manifest__small">лучше, чем десять вежливых</span></p>
+      <p class="manifest__line manifest__line--3"><s>креативно</s> <ins>понятно</ins></p>
+      <p class="manifest__line manifest__line--4">«Нет» мы говорим<br><span>чаще, чем «да»</span></p>
+    </section>
+
+    <section class="services" id="chto-delaem" aria-labelledby="services-title">
+      <h2 id="services-title" class="section-title">Что делаем</h2>
+      <ol class="services__list">
+        <li>
+          <span class="services__no">01</span>
+          <h3>Айдентика</h3>
+          <p>Имя, если нужно, знак, шрифт, цвета, вывеска, упаковка и правила, по которым всё это потом живёт без нас.</p>
+          <p class="services__meta"><span>4–6 недель</span><span>от 450 000 ₽</span></p>
+        </li>
+        <li>
+          <span class="services__no">02</span>
+          <h3>Сайт</h3>
+          <p>Не шаблон с заменой картинок. Пишем тексты, придумываем структуру, рисуем и верстаем. Отдаём с доступом и инструкцией.</p>
+          <p class="services__meta"><span>5–8 недель</span><span>от 380 000 ₽</span></p>
+        </li>
+        <li>
+          <span class="services__no">03</span>
+          <h3>Кампания</h3>
+          <p>Одна идея на запуск или сезон: плакаты в городе, ролик, посты, промо в соцсетях. Считаем охват до старта, а не после.</p>
+          <p class="services__meta"><span>3–5 недель</span><span>от 300 000 ₽</span></p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sketches" id="nabroski" aria-labelledby="sketches-title">
+      <div class="sketches__head">
+        <h2 id="sketches-title" class="section-title">Наброски</h2>
+        <p>Это не кейсы. Так выглядят идеи, которые мы приносим на первую встречу, ещё до договора. Бренды придуманы.</p>
+      </div>
+
+      <article class="sketch">
+        <div class="poster poster--bread" aria-hidden="true">
+          <span class="poster__big">МЯ<br>КИШ</span>
+          <span class="poster__small">пекарня<br>с 6:00</span>
         </div>
-        <h1 class="hero__title reveal">
-          Делаем <span class="outline">бренды</span> громкими,
-          а рекламу <span class="outline">эффективнее</span>
-        </h1>
-        <p class="hero__text reveal" style="--d:.08s">
-          ШУМ: digital-агентство полного цикла. Проектируем сайты, собираем айдентику
-          и ведём рекламу так, чтобы заявки приходили, конверсия росла,
-          а отчёты были понятны без переводчика.
+        <div class="sketch__text">
+          <h3>Пекарня «Мякиш»</h3>
+          <p>Задача: третья пекарня на улице, и все три пахнут одинаково. Идея: вывеска как батон — буквы режутся по слогам, ломтями. Тот же приём на пакетах, ценниках и в меню.</p>
+          <p class="sketch__deliver">Знак, вывеска, пакет, ценники</p>
+        </div>
+      </article>
+
+      <article class="sketch sketch--flip">
+        <div class="poster poster--gym" aria-hidden="true">
+          <span class="poster__count">8</span>
+          <span class="poster__line">утра. Подъём<br>до работы.</span>
+          <span class="poster__tag">ЗАЛ «ПОДХОД»</span>
+        </div>
+        <div class="sketch__text">
+          <h3>Зал «Подход»</h3>
+          <p>Задача: зал работает с 6 утра, но все думают, что это для спортсменов. Идея: серия плакатов-часов. Каждый — одно время дня и одна причина прийти именно тогда.</p>
+          <p class="sketch__deliver">Серия из шести плакатов, сторис, расписание</p>
+        </div>
+      </article>
+
+      <article class="sketch">
+        <div class="poster poster--tea" aria-hidden="true">
+          <span class="poster__tea">не&nbsp;кофе</span>
+          <span class="poster__sub">чайная для тех,<br>кто уже не&nbsp;может</span>
+        </div>
+        <div class="sketch__text">
+          <h3>Чайная «Не кофе»</h3>
+          <p>Задача: чайная среди десяти кофеен. Идея: не спорить с кофе, а дать имя усталости от него. Название — уже реклама, всё остальное его поддерживает.</p>
+          <p class="sketch__deliver">Имя, знак, меню, кампания на открытие</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="process" id="kak-rabotaem" aria-labelledby="process-title">
+      <h2 id="process-title" class="section-title">Как работаем</h2>
+      <ol class="process__list">
+        <li><span class="process__when">Неделя 1</span><h3>Разговор</h3><p>Встречаемся, задаём неудобные вопросы. Иногда после этого советуем ничего не делать.</p></li>
+        <li><span class="process__when">Неделя 2</span><h3>Три идеи</h3><p>Приносим три направления в набросках. Выбираете одно, мы спорим, если выбрали самое тихое.</p></li>
+        <li><span class="process__when">Недели 3–5</span><h3>Работа</h3><p>Показываем по пятницам, правки собираем одним списком. Никаких «посмотрите в понедельник».</p></li>
+        <li><span class="process__when">Финал</span><h3>Передача</h3><p>Исходники, шрифты с лицензиями, правила и созвон через месяц: проверить, как живёт.</p></li>
+      </ol>
+    </section>
+
+    <section class="contact" id="napisat" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="contact__title">Расскажите,<br>что болит</h2>
+      <form class="form" novalidate>
+        <p class="form__field">
+          <label for="f-name">Как вас зовут</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2">
+          <span class="form__error" id="f-name-error" hidden>Напишите имя, хотя бы две буквы</span>
         </p>
-        <div class="hero__actions reveal" style="--d:.16s">
-          <a href="#contacts" class="btn btn--primary btn--lg">Обсудить проект</a>
-          <a href="#cases" class="btn btn--ghost btn--lg">Смотреть кейсы</a>
-        </div>
-      </div>
-    </section>
-
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Сайты&nbsp;✦&nbsp;Брендинг&nbsp;✦&nbsp;Реклама&nbsp;✦&nbsp;Аналитика&nbsp;✦&nbsp;Сайты&nbsp;✦&nbsp;Брендинг&nbsp;✦&nbsp;Реклама&nbsp;✦&nbsp;Аналитика&nbsp;✦&nbsp;</span>
-        <span>Сайты&nbsp;✦&nbsp;Брендинг&nbsp;✦&nbsp;Реклама&nbsp;✦&nbsp;Аналитика&nbsp;✦&nbsp;Сайты&nbsp;✦&nbsp;Брендинг&nbsp;✦&nbsp;Реклама&nbsp;✦&nbsp;Аналитика&nbsp;✦&nbsp;</span>
-      </div>
-    </div>
-
-    <section id="services" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title">Услуги</h2>
-          <p class="section-sub">Четыре направления. Одна цель: рост продаж. Цены честные, объём работ фиксируем в договоре.</p>
-        </div>
-
-        <div class="acc">
-          <article class="acc__item reveal">
-            <button class="acc__head" type="button" aria-expanded="false">
-              <span class="acc__num">01</span>
-              <span class="acc__name">Сайты</span>
-              <span class="acc__price">от 90 000 ₽</span>
-              <span class="acc__icon" aria-hidden="true">+</span>
-            </button>
-            <div class="acc__body">
-              <div class="acc__body-inner">
-                <p>Корпоративные сайты, лендинги и интернет-магазины. Изучаем аудиторию, собираем прототип, рисуем дизайн и убираем всё лишнее, что мешает странице загружаться быстро.</p>
-                <ul class="chips">
-                  <li>Лендинги</li><li>Корпоративные сайты</li><li>E-commerce</li><li>Поддержка</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="acc__item reveal" style="--d:.06s">
-            <button class="acc__head" type="button" aria-expanded="false">
-              <span class="acc__num">02</span>
-              <span class="acc__name">Брендинг</span>
-              <span class="acc__price">от 120 000 ₽</span>
-              <span class="acc__icon" aria-hidden="true">+</span>
-            </button>
-            <div class="acc__body">
-              <div class="acc__body-inner">
-                <p>Нейминг, логотип, фирменный стиль и брендбук. Находим характер бренда, который отличает вас от конкурентов на первом экране сайта и в маленькой аватарке.</p>
-                <ul class="chips">
-                  <li>Айдентика</li><li>Нейминг</li><li>Брендбук</li><li>Гайдлайны</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="acc__item reveal" style="--d:.12s">
-            <button class="acc__head" type="button" aria-expanded="false">
-              <span class="acc__num">03</span>
-              <span class="acc__name">Performance</span>
-              <span class="acc__price">от 60 000 ₽/мес</span>
-              <span class="acc__icon" aria-hidden="true">+</span>
-            </button>
-            <div class="acc__body">
-              <div class="acc__body-inner">
-                <p>Яндекс Директ, VK Реклама и сквозная аналитика. Считаем не клики, а стоимость заявки и возврат на маркетинг: каждый рубль бюджета виден в отчёте.</p>
-                <ul class="chips">
-                  <li>Контекст</li><li>Таргет</li><li>Сквозная аналитика</li><li>A/B-тесты</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="acc__item reveal" style="--d:.18s">
-            <button class="acc__head" type="button" aria-expanded="false">
-              <span class="acc__num">04</span>
-              <span class="acc__name">Контент</span>
-              <span class="acc__price">от 45 000 ₽/мес</span>
-              <span class="acc__icon" aria-hidden="true">+</span>
-            </button>
-            <div class="acc__body">
-              <div class="acc__body-inner">
-                <p>Контент-стратегия, тексты, фото и видео. Пишем так, чтобы вас читали до конца, и снимаем так, чтобы досматривали. План на месяц согласуем заранее.</p>
-                <ul class="chips">
-                  <li>SMM</li><li>Копирайтинг</li><li>Продакшн</li><li>Email-рассылки</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="cases" class="section section--paper">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title">Кейсы</h2>
-          <p class="section-sub">Кейсы и метрики демонстрационные. ШУМ: концепт-проект для портфолио, а не действующее агентство.</p>
-        </div>
-
-        <div class="cases">
-          <article class="case reveal">
-            <div class="case__tags"><span>E-commerce</span><span>Сайт</span></div>
-            <h3 class="case__title">«Лофт&amp;Ко»: мебель на заказ</h3>
-            <p class="case__text">Переупаковали каталог и перезапустили контекст: сайт стал приносить заявки вместо просто посещений.</p>
-            <div class="case__result">
-              <strong>+140%</strong>
-              <span>заявок за три месяца</span>
-            </div>
-          </article>
-
-          <article class="case reveal" style="--d:.06s">
-            <div class="case__tags"><span>Медицина</span><span>Performance</span></div>
-            <h3 class="case__title">«Доктор А»: сеть клиник</h3>
-            <p class="case__text">Пересобрали кампании и связали рекламу с CRM: лид подешевел на 38%, поток записей вырос на четверть.</p>
-            <div class="case__result">
-              <strong>−38%</strong>
-              <span>цена заявки</span>
-            </div>
-          </article>
-
-          <article class="case reveal" style="--d:.12s">
-            <div class="case__tags"><span>EdTech</span><span>Брендинг</span></div>
-            <h3 class="case__title">«Пифагор»: онлайн-школа</h3>
-            <p class="case__text">Обновили айдентику и собрали лендинг курса: конверсия в регистрацию достигла 9,4% на холодном трафике.</p>
-            <div class="case__result">
-              <strong>12 000</strong>
-              <span>регистраций за первый месяц</span>
-            </div>
-          </article>
-
-          <article class="case reveal" style="--d:.18s">
-            <div class="case__tags"><span>HoReCa</span><span>Брендинг</span></div>
-            <h3 class="case__title">«Темп»: сеть кофеен</h3>
-            <p class="case__text">Новый стиль, меню-борды и упаковка навынос: гости стали брать десерт к кофе заметно чаще.</p>
-            <div class="case__result">
-              <strong>+65%</strong>
-              <span>средний чек</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="approach" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title">Подход</h2>
-          <p class="section-sub">Работаем спринтами по две недели и показываем результат каждую пятницу. Без «мы ещё пилим».</p>
-        </div>
-
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step__num">01</span>
-            <h3 class="step__title">Погружение</h3>
-            <p>Созваниваемся, задаём неудобные вопросы, изучаем рынок и конкурентов. Итог этапа: бриф и гипотезы роста.</p>
-          </li>
-          <li class="step reveal" style="--d:.06s">
-            <span class="step__num">02</span>
-            <h3 class="step__title">Стратегия</h3>
-            <p>Формулируем позиционирование, структуру сайта и медиаплан. Считаем экономику проекта до старта, а не после.</p>
-          </li>
-          <li class="step reveal" style="--d:.12s">
-            <span class="step__num">03</span>
-            <h3 class="step__title">Производство</h3>
-            <p>Дизайн, вёрстка, тексты, настройка рекламы. Двигаемся короткими спринтами и демонстрируем прогресс вживую.</p>
-          </li>
-          <li class="step reveal" style="--d:.18s">
-            <span class="step__num">04</span>
-            <h3 class="step__title">Рост</h3>
-            <p>Подключаем аналитику, тестируем гипотезы и оптимизируем то, что приносит деньги. Отчёт: раз в месяц, без воды.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="stats" aria-label="Агентство в цифрах">
-      <div class="container">
-        <div class="stats__grid">
-          <div class="stat reveal">
-            <span class="stat__value" data-counter data-target="7" data-suffix="">0</span>
-            <span class="stat__label">лет на рынке</span>
-          </div>
-          <div class="stat reveal" style="--d:.06s">
-            <span class="stat__value" data-counter data-target="120" data-suffix="+">0</span>
-            <span class="stat__label">проектов запущено</span>
-          </div>
-          <div class="stat reveal" style="--d:.12s">
-            <span class="stat__value" data-counter data-target="94" data-suffix="%">0</span>
-            <span class="stat__label">клиентов возвращаются</span>
-          </div>
-          <div class="stat reveal" style="--d:.18s">
-            <span class="stat__value" data-counter data-target="18" data-suffix="">0</span>
-            <span class="stat__label">отраслей в портфолио</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="reviews" class="section section--paper">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title">Отзывы</h2>
-          <p class="section-sub">Отзывы вымышленные, как и сам бренд: это концепт-проект для портфолио.</p>
-        </div>
-
-        <div class="reviews">
-          <blockquote class="review reveal">
-            <p>«Пришли за сайтом, остались за рекламой. Через квартал увидели рост заявок на 140%: впервые цифры в отчёте совпали с кассой».</p>
-            <footer><strong>Марина Соколова</strong><span>коммерческий директор, «Лофт&amp;Ко»</span></footer>
-          </blockquote>
-          <blockquote class="review reveal" style="--d:.06s">
-            <p>«Команда ШУМа не боится говорить "это не сработает". Сберегли бюджет на нерабочих каналах и вывели школу на 12 000 регистраций».</p>
-            <footer><strong>Игорь Петренко</strong><span>основатель онлайн-школы «Пифагор»</span></footer>
-          </blockquote>
-          <blockquote class="review reveal" style="--d:.12s">
-            <p>«Наконец-то подрядчик, который сдаёт в срок. Дизайн утвердили с первого раза, заявка из рекламы подешевела на 38%».</p>
-            <footer><strong>Анна Гриценко</strong><span>маркетолог, сеть клиник «Доктор А»</span></footer>
-          </blockquote>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacts" class="section contact">
-      <div class="container contact__grid">
-        <div class="contact__info reveal">
-          <h2 class="section-title">Обсудим ваш проект?</h2>
-          <p class="section-sub">Расскажите о задаче, и мы вернёмся с оценкой и планом в течение одного рабочего дня.</p>
-          <ul class="contact__list">
-            <li><span>Почта</span><span>Макетный адрес: hello@shum.agency</span></li>
-            <li><span>Телефон</span><span>Демонстрационный номер: +7 (495) 120-45-67</span></li>
-            <li><span>Офис</span><span>Адрес в этой версии демонстрационный</span></li>
-          </ul>
-        </div>
-
-        <form class="form reveal" id="lead-form" novalidate style="--d:.1s">
-          <div class="form__body">
-            <div class="field">
-              <label for="f-name">Ваше имя *</label>
-              <input type="text" id="f-name" name="name" placeholder="Как к вам обращаться" autocomplete="name">
-              <span class="field__error" aria-live="polite"></span>
-            </div>
-            <div class="field">
-              <label for="f-contact">Телефон или email *</label>
-              <input type="text" id="f-contact" name="contact" placeholder="+7 (___) ___-__-__ или mail@company.ru" autocomplete="tel">
-              <span class="field__error" aria-live="polite"></span>
-            </div>
-            <div class="field">
-              <label for="f-budget">Бюджет</label>
-              <select id="f-budget" name="budget">
-                <option value="" selected>Выберите вариант</option>
-                <option>до 100 000 ₽</option>
-                <option>100 000–300 000 ₽</option>
-                <option>300 000–500 000 ₽</option>
-                <option>от 500 000 ₽</option>
-                <option>пока не определился</option>
-              </select>
-              <span class="field__error" aria-live="polite"></span>
-            </div>
-            <div class="field">
-              <label for="f-message">О проекте</label>
-              <textarea id="f-message" name="message" rows="3" placeholder="Пара слов о задаче и сроках"></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary btn--lg form__submit">Отправить заявку</button>
-            <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
-          </div>
-
-          <div class="form__success" role="status" hidden>
-            <span class="form__success-badge">✓</span>
-            <h3>Заявка улетела!</h3>
-            <p>Это демонстрационная форма. Данные никуда не отправляются.</p>
-            <button type="button" class="btn btn--ghost" id="form-reset">Отправить ещё одну</button>
-          </div>
-        </form>
-      </div>
+        <p class="form__field">
+          <label for="f-contact">Почта или телеграм</label>
+          <input id="f-contact" name="contact" type="text" autocomplete="email" required>
+          <span class="form__error" id="f-contact-error" hidden>Нужна почта вида name@example.com или ник вида @name</span>
+        </p>
+        <p class="form__field form__field--wide">
+          <label for="f-task">Что за компания и что не так</label>
+          <textarea id="f-task" name="task" rows="4"></textarea>
+        </p>
+        <button class="form__send" type="submit">Отправить</button>
+        <p class="form__done" role="status" hidden>Спасибо. Это концепт, поэтому заявка никуда не ушла, но форма работает так же, как работала бы по-настоящему.</p>
+      </form>
+      <p class="contact__mail">или пишите на <a href="mailto:hello@example.com">hello@example.com</a></p>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="marquee marquee--footer" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Есть задача?&nbsp;✦&nbsp;Напишите нам&nbsp;✦&nbsp;Есть задача?&nbsp;✦&nbsp;Напишите нам&nbsp;✦&nbsp;</span>
-        <span>Есть задача?&nbsp;✦&nbsp;Напишите нам&nbsp;✦&nbsp;Есть задача?&nbsp;✦&nbsp;Напишите нам&nbsp;✦&nbsp;</span>
-      </div>
-    </div>
-    <div class="container footer__grid">
-      <div class="footer__brand">
-        <a class="logo logo--footer" href="#top">ШУМ<span class="logo__star">*</span></a>
-        <p>Digital-агентство полного цикла.<br>Сайты, брендинг, performance.</p>
-      </div>
-      <nav class="footer__col" aria-label="Меню в подвале">
-        <h3>Меню</h3>
-        <a href="#services">Услуги</a>
-        <a href="#cases">Кейсы</a>
-        <a href="#approach">Подход</a>
-        <a href="#reviews">Отзывы</a>
-      </nav>
-      <div class="footer__col">
-        <h3>Контакты</h3>
-        <a href="mailto:hello@shum.agency">hello@shum.agency</a>
-        <a href="tel:+74951204567">+7 (495) 120-45-67</a>
-        <a href="https://t.me/shum_agency" target="_blank" rel="noopener">Telegram: @shum_agency</a>
-        <a href="https://www.behance.net/shum-agency" target="_blank" rel="noopener">Behance: /shum-agency</a>
-      </div>
-    </div>
-    <div class="container footer__bottom">
-      <span>© <span id="year">2025</span> ШУМ*, концепт-проект для портфолио</span>
-      <span>Контакты на странице демонстрационные</span>
-    </div>
+  <footer class="foot">
+    <p>ШУМ — концепт сайта для вымышленного агентства. Бренды в набросках, цены и почта придуманы.</p>
+    <p><a href="https://github.com/hmsusbusas-png/shum-agency">Код сайта</a></p>
   </footer>
-
-  <script src="js/main.js"></script>
+  <script src="js/form.js" defer></script>
 </body>
 </html>
