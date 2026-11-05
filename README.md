@@ -4,7 +4,7 @@ Website concept for a fictional branding agency, built on oversized type and CSS
 
 Концепт сайта для вымышленного агентства «ШУМ». Агентство продаёт смелость, поэтому сайт сделан на крупной типографике: слово «ШУМ» на всю ширину экрана, манифест строками в 10 rem и плакаты, свёрстанные на чистом CSS без картинок.
 
-Демо: https://hmsusbusas-png.github.io/shum-agency/
+Демо: https://zaxdevv.github.io/shum-agency/
 
 ![Первый экран](docs/desktop.jpg)
 
@@ -24,7 +24,7 @@ Website concept for a fictional branding agency, built on oversized type and CSS
 ## Как запустить
 
 ```sh
-git clone https://github.com/hmsusbusas-png/shum-agency
+git clone https://github.com/zaxdevv/shum-agency
 cd shum-agency
 python -m http.server 8000
 ```
