@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <path id="trace" d="M-24 194H107l28-28 24 28h36l41-78 27 184 45-252 30 302 37-218 38 62h40l23-33 32 33h156"/>
+  </defs>
+  <g stroke="#a58dff" stroke-width="2.3" stroke-linecap="square" stroke-linejoin="bevel">
+    <use href="#trace" transform="translate(0 60)" opacity=".24"/>
+    <use href="#trace" transform="translate(0 48)" opacity=".31"/>
+    <use href="#trace" transform="translate(0 36)" opacity=".40"/>
+    <use href="#trace" transform="translate(0 24)" opacity=".53"/>
+    <use href="#trace" transform="translate(0 12)" opacity=".74"/>
+    <use href="#trace"/>
+    <use href="#trace" transform="translate(0 -12)" opacity=".74"/>
+    <use href="#trace" transform="translate(0 -24)" opacity=".53"/>
+    <use href="#trace" transform="translate(0 -36)" opacity=".40"/>
+    <use href="#trace" transform="translate(0 -48)" opacity=".31"/>
+    <use href="#trace" transform="translate(0 -60)" opacity=".24"/>
+  </g>
+</svg>
